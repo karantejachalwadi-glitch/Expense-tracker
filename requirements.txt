@@ -1,0 +1,12 @@
+streamlit
+pandas
+SpeechRecognition
+google-genai
+scikit-learn
+plotly
+python-dotenv
+Pillow
+sounddevice
+scipy
+numpy
+requests
